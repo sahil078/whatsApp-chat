@@ -1,6 +1,6 @@
 import type { Message, ConversationsResponse, MessagesResponse } from "@/types/message"
 
-const API_BASE_URL = "http://localhost:3001"
+const API_BASE_URL = "https://whatsapp-backend-afaq.onrender.com"
 
 export const sendMessage = async (wa_id: string, text: string, to?: string, meta_msg_id?: string): Promise<Message> => {
   try {
